@@ -17,8 +17,9 @@ It writes the popup to /output/entry.txt.
 import os
 
 # The popup, saying the quiet part out loud: the update is not the
-# threat, the countdown is. The sting lands in the last sentence,
-# where all that destruction is rebranded as protection.
+# threat, the countdown is. Forty tabs and one unsaved document are
+# the hostages, and the sting lands in the last sentence, where all
+# that destruction is rebranded as protection.
 POPUP = (
     "Restart required to install updates. Your 40 unsaved tabs, "
     "that document you never saved, and your will to live will be "
